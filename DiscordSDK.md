@@ -1,5 +1,5 @@
 **It's just a documentation!**  
-I am not the creator of the discordsdk!
+I am not the creator of the [discordsdk](https://github.com/LennyPhoenix/py-discord-sdk)!
 ## Activity
 ### ID
 ```python
