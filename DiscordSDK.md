@@ -25,22 +25,22 @@ Returns **str**
 ```python
 activity.timestamps
 ```
-Returns **ActivityTimestamps**
+Returns [**ActivityTimestamps**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-timestamps)
 ### Assets
 ```python
 activity.assets
 ```
-Returns **ActivityAssets**
+Returns [**ActivityAssets**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-assets)
 ### Party
 ```python
 activity.party
 ```
-Returns **ActivityParty**
+Returns [**ActivityParty**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-party)
 ### Secrets
 ```python
 activity.secrets
 ```
-Returns **ActivitySecrets**
+Returns [**ActivitySecrets**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-secrets)
 ### Instance
 ```python
 activity.instance
@@ -88,8 +88,8 @@ Returns **str**
 ```python
 activity.party.size
 ```
-Returns **ActivityPartySize**
-## Activity Size
+Returns [**ActivityPartySize**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-size)
+## Activity Party Size
 ### Max
 ```python
 activity.party.size.max_size
