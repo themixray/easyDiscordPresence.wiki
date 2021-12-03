@@ -88,7 +88,7 @@ Returns **str**
 ```python
 activity.party.size
 ```
-Returns [**ActivityPartySize**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-size)
+Returns [**ActivityPartySize**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity-party-size)
 ## Activity Party Size
 ### Max
 ```python
