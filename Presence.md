@@ -29,4 +29,4 @@ Get/set the activity
 ```python
 presence.activity
 ```
-Returns **discordsdk.Activity**
+Returns [**Activity**](https://github.com/themixray/easyDiscordPresence/wiki/DiscordSDK#activity)
